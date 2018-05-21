@@ -4,6 +4,8 @@
 
 This place lays out the current status of Eth3r, and helps plan for the future.
 
+**NOTE: THIS PAGE IS NO LONGER ACCURATE WITH THE RELEASE OF THE WINDOWS VERSION AND NEEDS UPDATING!**
+
 ## Where we are now (What eth3r can do)
 
 1. Generate custom `RootFS` image (tested on N88AP 6.1.3)
